@@ -9,7 +9,7 @@ const userSchema = new mongoose.Schema({
     default: "viewer",
   },
   status: {
-    type: "String",
+    type: String,
     enum: ["Active", "Inactive"],
     default: "Active",
   },

@@ -1,11 +1,14 @@
 import express from "express";
 import "dotenv/config";
+import cors from "cors";
 import { connectDB } from "./src/config/db.js";
 import authRoutes from "./src/routes/authroutes.js";
 // import { authenticateUser } from "./src/middlewares/authmiddleware.js";
 import recordRoutes from "./src/routes/recordroutes.js";
 import dashboardroutes from "./src/routes/dashboardroutes.js";
+
 const app = express();
+app.use(cors());
 connectDB();
 
 app.use(express.json());

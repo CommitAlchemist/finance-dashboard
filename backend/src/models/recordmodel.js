@@ -28,4 +28,8 @@ const recordSchema = new mongoose.Schema(
   },
   { timestamps: true },
 );
+recordSchema.index(
+  { category: 1, type: 1, note: 1, date: 1, user: 1 },
+  { unique: true },
+);
 export const Record = mongoose.model("Record", recordSchema);
